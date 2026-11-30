@@ -22,6 +22,23 @@ A escolha do tema está relacionada aos meus estudos em Análise e Desenvolvimen
 
 ---
 
+## Fundamentos Teóricos
+
+A Árvore de Decisão (Decision Tree) é um algoritmo de Machine Learning supervisionado utilizado para classificação e regressão.
+
+Seu funcionamento consiste em dividir os dados por meio de perguntas e regras de decisão, formando uma estrutura semelhante a uma árvore.
+
+Seus principais componentes são:
+
+- **Nó raiz:** início da árvore.
+- **Nós internos:** representam perguntas e condições.
+- **Ramos:** representam os caminhos das decisões.
+- **Nós folha:** apresentam o resultado final.
+
+Entre suas vantagens estão a facilidade de interpretação e a capacidade de trabalhar com diferentes tipos de dados.
+
+Uma das principais limitações é o overfitting, que acontece quando o modelo se ajusta excessivamente aos dados de treinamento e apresenta dificuldades para realizar previsões em novos dados.
+
 # 📚 Curadoria de Fontes
 
 Foram selecionadas fontes relacionadas a Python, Machine Learning e Árvores de Decisão.
@@ -78,14 +95,76 @@ A Inteligência Artificial foi utilizada como apoio ao processo de aprendizagem,
 
 ---
 
-# 🧠 Engenharia de Prompts
+# Engenharia de Prompts
 
 Durante o projeto foram elaborados diferentes prompts para testar como a forma da pergunta influencia a qualidade da resposta.
 
+## Mapa Mental — Árvore de Decisão
+
+Foi criado um mapa mental utilizando o NotebookLM para organizar e visualizar os principais conceitos de Árvore de Decisão em Machine Learning.
+
+O material ajuda a compreender a estrutura do algoritmo, seus componentes e o funcionamento do processo de tomada de decisão.
+
+**Link para visualizar o mapa mental:**
+
+https://notebooklm.link.google/oihEW2RFH34p
+
 ## Prompt 1 — Explicação para iniciante
 
-```text
+````text
 Explique o que é uma Árvore de Decisão em Machine Learning utilizando
 uma linguagem simples, como se estivesse ensinando um estudante de
 Análise e Desenvolvimento de Sistemas que está começando a estudar IA.
 Utilize exemplos práticos.
+
+
+### Conclusão
+
+O desenvolvimento deste projeto permitiu aprofundar os conhecimentos sobre Machine Learning e Árvores de Decisão.
+
+A utilização do NotebookLM ajudou na organização dos estudos, na compreensão dos conceitos e na consulta das fontes selecionadas.
+
+Além da parte teórica, foi possível desenvolver e executar um exemplo prático utilizando Python e Scikit-learn.
+
+Este projeto representa mais uma etapa do meu aprendizado em Análise e Desenvolvimento de Sistemas e no caminho de especialização em Dados e Inteligência Artificial.```
+
+
+---
+
+# 💬 Perguntas e Respostas do NotebookLM
+
+Durante o desenvolvimento do projeto, foram realizadas perguntas ao NotebookLM utilizando as fontes selecionadas para aprofundar os conhecimentos sobre Árvore de Decisão.
+
+### Pergunta 1 — Conceito e funcionamento
+
+**Pergunta:** O que é uma Árvore de Decisão em Machine Learning, como funciona e quais são suas principais vantagens e limitações?
+
+**Resposta:** A Árvore de Decisão é um algoritmo de aprendizado supervisionado utilizado para classificação e regressão. Seu funcionamento ocorre por meio de divisões sucessivas dos dados, utilizando perguntas e regras de decisão. Entre suas vantagens estão a facilidade de interpretação e visualização. Uma limitação é o overfitting.
+
+**Fonte:** Inserir o nome da fonte indicada na citação do NotebookLM.
+
+### Pergunta 2 — Critérios de divisão
+
+**Pergunta:** Como uma Árvore de Decisão escolhe as melhores divisões dos dados?
+
+**Resposta:** O modelo utiliza critérios como Índice Gini e Entropia para avaliar a qualidade das divisões. O Ganho de Informação ajuda a avaliar a redução da incerteza.
+
+**Fonte:** Inserir o nome da fonte indicada na citação do NotebookLM.
+
+### Pergunta 3 — Aplicações e limitações
+
+**Pergunta:** Quais são as principais aplicações, vantagens e desvantagens das Árvores de Decisão?
+
+**Resposta:** O algoritmo pode ser aplicado em problemas de classificação e regressão. Sua facilidade de interpretação é uma vantagem, enquanto o overfitting é uma de suas principais limitações.
+
+### Fontes de Pesquisa
+
+- https://scikit-learn.org/stable/modules/tree.html
+- https://docs.python.org/3/
+- https://developers.google.com/machine-learning/crash-course
+- https://colab.research.google.com/
+
+### Evidências
+
+Os prints das respostas e suas respectivas citações estão disponíveis na pasta `evidencias` deste repositório.
+````
